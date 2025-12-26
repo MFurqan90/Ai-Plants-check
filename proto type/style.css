@@ -1,0 +1,39 @@
+
+        body {
+            background: linear-gradient(135deg, #74c69d 0%, #52b788 50%, #40916c 100%);
+            font-family: 'Arial', sans-serif;
+        }
+        .upload-area {
+            transition: all 0.3s ease;
+        }
+        .upload-area:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .loading-spinner {
+            border: 4px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top: 4px solid #fff;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .result-card {
+            animation: fadeIn 0.5s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Camera Modal Styles */
+        #cameraModal {
+            background-color: rgba(0,0,0,0.8);
+        }
+        #videoFeed {
+            transform: scaleX(-1); /* Mirror effect */
+        }
+ 
